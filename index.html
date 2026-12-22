@@ -54,8 +54,9 @@ section{padding:clamp(72px,9vw,124px) 0}
 .sw-in .st:nth-child(2){background:var(--wine);animation-delay:.3s}
 .sw-in .st:nth-child(3){background:var(--blush);animation-delay:.5s}
 @keyframes stroke{to{transform:scaleX(1)}}
-.sw-in .nm{position:relative;z-index:2;text-align:center;color:var(--cream);opacity:0;animation:nm .8s var(--ease) 1.1s forwards}
-.sw-in .nm b{display:block;font:400 clamp(3.4rem,11vw,8rem)/1 var(--disp);text-shadow:0 6px 30px rgba(42,24,18,.35)}
+.sw-in .nm{position:relative;z-index:2;text-align:center;color:var(--wine);opacity:0;animation:nm .8s var(--ease) 1.1s forwards;background:var(--cream);padding:clamp(18px,3vw,30px) clamp(26px,5vw,60px);border-radius:28px;box-shadow:0 30px 60px -20px rgba(42,24,18,.6);max-width:92vw}
+.sw-in .nm b{display:block;font:400 clamp(3rem,10vw,7.4rem)/1 var(--disp);-webkit-text-stroke:2px var(--wine);letter-spacing:.01em}
+.sw-in .nm small{color:var(--choc);font-size:.9rem;font-weight:700}
 .sw-in .nm small{font:600 .8rem var(--sans);letter-spacing:.3em;text-transform:uppercase}
 @keyframes nm{from{opacity:0;transform:translateY(20px);letter-spacing:.2em}to{opacity:1;transform:none}}
 .js.ld body{overflow:hidden}
