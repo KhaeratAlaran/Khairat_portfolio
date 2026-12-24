@@ -189,7 +189,7 @@ nav.on{background:rgba(246,238,228,.9);backdrop-filter:blur(10px);box-shadow:0 1
     <div class="lft"><h2 class="up">Hi, I’m <i>Khairat</i></h2>
       <div class="snaps up" aria-hidden="true">
         <figure class="pol p1"><span class="tape"></span><img src="v/portrait.webp" alt=""><figcaption>Khairat</figcaption></figure>
-        <figure class="pol p2"><span class="tape"></span><img src="v/routine.jpg" alt=""><figcaption>on set</figcaption></figure>
+        <figure class="pol p2"><span class="tape"></span><img src="v/scrubs-photo.webp" alt="Khairat in scrubs"><figcaption>on set</figcaption></figure>
         <svg class="heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.3 2.5h2c.7-1.3 2.2-2.5 4.3-2.5 3.7 0 5.8 3.8 4.3 7.3C19.5 16.4 12 21 12 21Z"/></svg>
         <span class="chip c1">Skincare lover</span><span class="chip c2">Based in Nigeria</span><span class="chip c3">Storyteller</span>
       </div></div>
@@ -428,19 +428,22 @@ const rw=['Skincare & beauty','Makeup','Lifestyle','Fashion & styling','Product 
 const rr=rw.map(w=>`<span>${w}</span>`).join('');$('rib').innerHTML=rr+rr;
 
 /* videos */
-const CATS=['All','Skincare & beauty','UGC & product','Brand content'];
+const CATS=['All','UGC','Brand content','Educational'];
 const V=[
- ['sunscreen','My favourite sunscreen','Skincare & beauty'],
- ['cakemix','Doolilis Bakery red velvet mix','UGC & product'],
- ['onewaycab','OneWayCab NG business promo','Brand content'],
- ['serum','The serum that changed my skin','Skincare & beauty'],
- ['settingspray','Waterproof setting spray, tested','Skincare & beauty'],
- ['scrubs','Scrubs, styled my way','UGC & product'],
- ['nexorra','Nexorra product showcase','UGC & product'],
- ['foodspot','A food spot worth the visit','Brand content'],
- ['routine','My skincare routine','Skincare & beauty'],
- ['stives','St. Ives voiceover review','UGC & product'],
- ['sunscreen2','Sunscreen, but make it relatable','Skincare & beauty']
+ ['review1','Product review','UGC'],
+ ['review2','Product review','UGC'],
+ ['cakemix','Product demo & review','UGC'],
+ ['routine','Product integration & storytelling','UGC'],
+ ['unboxing','Unboxing','UGC'],
+ ['sunscreen2','Relatable UGC & lifestyle content','UGC'],
+ ['scrubs','Product showcase','Brand content'],
+ ['onewaycab','Brand awareness','Brand content'],
+ ['nexorra','Brand feature','Brand content'],
+ ['brandlife','Lifestyle','Brand content'],
+ ['foodspot','Event coverage & brand content','Brand content'],
+ ['stives','Skincare','Educational'],
+ ['edu','Educational content','Educational'],
+ ['lifeedu','Lifestyle & educational content','Educational']
 ];
 V.sort((a,b)=>CATS.indexOf(a[2])-CATS.indexOf(b[2]));
 const reels=$('reels');
